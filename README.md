@@ -1,5 +1,7 @@
 # Chatingo
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-blue?style=for-the-badge&logo=vercel)](https://chatingo-coral.vercel.app/)
+
 Chatingo is a simple AI chat application built with Next.js that integrates with Google's Gemini AI. This project was bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Features
